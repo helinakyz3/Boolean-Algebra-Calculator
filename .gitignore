@@ -1,0 +1,8 @@
+.DS_Store
+*.o
+*.out
+a.out
+lex.yy.c
+boolcalc.tab.c
+boolcalc.tab.h
+boolcalc
